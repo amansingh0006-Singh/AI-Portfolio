@@ -60,6 +60,7 @@ function Contact() {
             <button type="submit">
               Send Message 🚀
             </button>
+          
 
           </form>
 
@@ -87,7 +88,7 @@ function Contact() {
 <p>
   📱
   <a href="tel:+919661922233">
-    +91 9661922233
+    +91 9XXXX22233
   </a>
 </p>
 

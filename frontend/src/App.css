@@ -253,7 +253,7 @@ button:hover{
 
 .about{
   min-height:100vh;
-  padding-top:180px;
+  padding-top:100px;
   padding-left:80px;
   padding-right:80px;
   text-align:center;
@@ -279,7 +279,7 @@ button:hover{
 
 .skills{
   min-height:100vh;
-  padding:120px 80px;
+  padding:90px 80px;
   text-align:center;
 }
 
@@ -330,7 +330,7 @@ button:hover{
 
 .projects{
   min-height:100vh;
-  padding:120px 80px;
+  padding:90px 80px;
   text-align:center;
 }
 

@@ -189,12 +189,13 @@ useEffect(() => {
         </a>
 
         <a
-          href="/AMAN RESUME IP.pdf"
+          href="/Aman_Singh_Resume.pdf"
           download="Aman_Singh_Resume.pdf"
           className="btn2"
         >
           Download Resume
         </a>
+
       </div>
     </div>
 
@@ -234,10 +235,27 @@ useEffect(() => {
           I love building modern websites, AI projects and interactive
           user experiences. My goal is to become a professional
           AI Full Stack Developer 🚀 */}
-          I'm Aman Singh, a Python Developer passionate about building modern web applications,
+          {/* I'm Aman Singh, a Python Developer passionate about building modern web applications,
            AI-powered solutions, and responsive user interfaces. I enjoy working with Python, FastAPI, 
            React.js, SQL, and modern web technologies. My goal is to become a 
-           professional AI Full-Stack Developer.
+           professional AI Full-Stack Developer. */}
+           I'm Aman Singh, an IT professional and aspiring Python Developer, passionate about building modern web applications, AI-powered solutions, and responsive user interfaces.
+
+I have professional experience as a Desktop Support Engineer, where I have worked on Windows 10/11, Microsoft 365, Outlook, hardware and software troubleshooting, networking, remote support, and IT operations.
+
+Along with my IT support experience, I enjoy working with Python, FastAPI, React.js, SQL, and modern web technologies. I am continuously improving my programming skills and exploring AI and full-stack development.
+
+**Technical Interests & Skills:**
+• Python & FastAPI
+• React.js & JavaScript
+• SQL & Database Management
+• AI-powered Applications
+• HTML & CSS
+• Windows & Desktop Support
+• Microsoft 365 & Networking
+• Hardware & Software Troubleshooting
+
+My goal is to become a professional AI Full-Stack Developer, build innovative solutions, and continuously grow in the technology industry.
         </p>
 
       </section>
@@ -322,8 +340,41 @@ useEffect(() => {
       </p>
     </div>
 
-  </div>
+    
+    <div className="card">
+      <h3>Networking</h3>
+      <p>
+        TCP/IP, DNS, DHCP and VPN
+      </p>
+    </div>
 
+
+    <div className="card">
+      <h3>Remote Desktop Support</h3>
+      <p>
+       IT Asset Management, Incident Management, Ticketing System
+      </p>
+    </div>
+
+    
+  <div className="card">
+      <h3>IT Technical Support</h3>
+      <p>
+       Windows 10/11, Microsoft 365, Outlook Support
+      </p>
+    </div>
+
+
+   <div className="card">
+      <h3>IT Technical Support</h3>
+      <p>
+       Hardware Troubleshooting, Software Installation, Active Directory
+
+      </p>
+    </div>
+
+    
+</div>
 </section>
 
       {/* ================= PROJECT SECTION ================= */}
